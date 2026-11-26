@@ -1,0 +1,5 @@
+kvstore_demo
+kvstore_tests
+kvstore_bench
+*.exe
+*.o
